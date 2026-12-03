@@ -1,0 +1,5 @@
+# Mount the browsing column. It replaces only the sidebar browsing region; the
+# conversation, session menus and every other seat stay DSH's own.
+- insert:
+    - id: nav
+      name: 'dsh-nav'

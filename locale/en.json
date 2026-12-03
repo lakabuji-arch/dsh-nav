@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session navigation",
+    "description": "Keeps only the workspaces and main sessions you actually use in the sidebar; the rest folds away."
+  }
+}
